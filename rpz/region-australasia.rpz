@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796126869 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796213277 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -77,7 +77,6 @@ vu CNAME .
 21.0.240.106.23.rpz-ip CNAME .
 20.0.128.233.24.rpz-ip CNAME .
 20.0.64.0.27.rpz-ip CNAME .
-21.0.80.0.27.rpz-ip CNAME .
 22.0.196.0.27.rpz-ip CNAME .
 15.0.0.32.27.rpz-ip CNAME .
 21.0.224.34.27.rpz-ip CNAME .
@@ -6302,6 +6301,7 @@ vu CNAME .
 23.0.92.229.141.rpz-ip CNAME .
 23.0.104.229.141.rpz-ip CNAME .
 22.0.112.229.141.rpz-ip CNAME .
+23.0.118.229.141.rpz-ip CNAME .
 16.0.0.243.141.rpz-ip CNAME .
 19.0.0.92.143.rpz-ip CNAME .
 16.0.0.96.143.rpz-ip CNAME .
@@ -6892,7 +6892,9 @@ vu CNAME .
 23.0.190.202.160.rpz-ip CNAME .
 16.0.0.206.160.rpz-ip CNAME .
 18.0.64.222.160.rpz-ip CNAME .
-18.0.128.222.160.rpz-ip CNAME .
+19.0.128.222.160.rpz-ip CNAME .
+21.0.160.222.160.rpz-ip CNAME .
+20.0.176.222.160.rpz-ip CNAME .
 22.0.196.222.160.rpz-ip CNAME .
 21.0.200.222.160.rpz-ip CNAME .
 20.0.208.222.160.rpz-ip CNAME .
@@ -7656,6 +7658,7 @@ vu CNAME .
 24.0.85.88.192.rpz-ip CNAME .
 24.0.101.88.192.rpz-ip CNAME .
 24.0.102.88.192.rpz-ip CNAME .
+24.0.119.88.192.rpz-ip CNAME .
 24.0.187.88.192.rpz-ip CNAME .
 24.0.190.88.192.rpz-ip CNAME .
 24.0.185.91.192.rpz-ip CNAME .
@@ -8589,7 +8592,6 @@ vu CNAME .
 20.0.32.67.202.rpz-ip CNAME .
 18.0.64.67.202.rpz-ip CNAME .
 19.0.64.68.202.rpz-ip CNAME .
-21.0.96.68.202.rpz-ip CNAME .
 21.0.112.68.202.rpz-ip CNAME .
 20.0.160.68.202.rpz-ip CNAME .
 20.0.96.69.202.rpz-ip CNAME .
