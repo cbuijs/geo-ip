@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796299696 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796386124 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -134,12 +134,13 @@ vi CNAME .
 20.0.0.152.2.rpz-ip CNAME .
 21.0.32.152.2.rpz-ip CNAME .
 23.0.40.152.2.rpz-ip CNAME .
-24.0.45.152.2.rpz-ip CNAME .
+23.0.44.152.2.rpz-ip CNAME .
 24.0.46.152.2.rpz-ip CNAME .
 23.0.58.152.2.rpz-ip CNAME .
 22.0.60.152.2.rpz-ip CNAME .
 19.0.128.152.2.rpz-ip CNAME .
 22.0.200.152.2.rpz-ip CNAME .
+24.0.209.152.2.rpz-ip CNAME .
 20.0.224.152.2.rpz-ip CNAME .
 22.0.240.152.2.rpz-ip CNAME .
 23.0.244.152.2.rpz-ip CNAME .
@@ -1988,7 +1989,7 @@ vi CNAME .
 19.0.96.101.129.rpz-ip CNAME .
 16.0.0.24.130.rpz-ip CNAME .
 24.0.163.43.130.rpz-ip CNAME .
-22.0.180.78.130.rpz-ip CNAME .
+23.0.180.78.130.rpz-ip CNAME .
 24.0.192.195.130.rpz-ip CNAME .
 23.0.194.195.130.rpz-ip CNAME .
 24.0.198.195.130.rpz-ip CNAME .
@@ -2093,6 +2094,7 @@ vi CNAME .
 22.0.136.28.139.rpz-ip CNAME .
 22.0.220.28.139.rpz-ip CNAME .
 22.0.224.28.139.rpz-ip CNAME .
+18.0.128.45.139.rpz-ip CNAME .
 16.0.0.79.139.rpz-ip CNAME .
 16.0.0.82.139.rpz-ip CNAME .
 18.0.64.84.139.rpz-ip CNAME .
@@ -5092,6 +5094,7 @@ vi CNAME .
 14.0.0.196.200.rpz-ip CNAME .
 15.0.0.200.200.rpz-ip CNAME .
 18.0.0.202.200.rpz-ip CNAME .
+22.0.76.202.200.rpz-ip CNAME .
 19.0.96.202.200.rpz-ip CNAME .
 17.0.128.202.200.rpz-ip CNAME .
 16.0.0.203.200.rpz-ip CNAME .
@@ -5367,6 +5370,7 @@ vi CNAME .
 21.0.56.190.203.rpz-ip CNAME .
 24.0.137.217.203.rpz-ip CNAME .
 22.0.64.8.204.rpz-ip CNAME .
+21.0.96.10.204.rpz-ip CNAME .
 21.0.152.11.204.rpz-ip CNAME .
 22.0.56.13.204.rpz-ip CNAME .
 22.0.104.13.204.rpz-ip CNAME .
@@ -7338,6 +7342,7 @@ vi CNAME .
 48.zz.280.81.2801.rpz-ip CNAME .
 48.zz.290.81.2801.rpz-ip CNAME .
 48.zz.2a0.81.2801.rpz-ip CNAME .
+48.zz.2b0.81.2801.rpz-ip CNAME .
 32.zz.82.2801.rpz-ip CNAME .
 32.zz.84.2801.rpz-ip CNAME .
 32.zz.86.2801.rpz-ip CNAME .
@@ -10060,6 +10065,7 @@ vi CNAME .
 32.zz.cc80.2803.rpz-ip CNAME .
 32.zz.cc90.2803.rpz-ip CNAME .
 32.zz.cca0.2803.rpz-ip CNAME .
+32.zz.ccb0.2803.rpz-ip CNAME .
 32.zz.ccc0.2803.rpz-ip CNAME .
 32.zz.ccd0.2803.rpz-ip CNAME .
 32.zz.cce0.2803.rpz-ip CNAME .
@@ -19040,6 +19046,8 @@ vi CNAME .
 32.zz.9b70.2804.rpz-ip CNAME .
 32.zz.9b74.2804.rpz-ip CNAME .
 32.zz.9b78.2804.rpz-ip CNAME .
+32.zz.9b7c.2804.rpz-ip CNAME .
+32.zz.9b80.2804.rpz-ip CNAME .
 28.zz.2806.rpz-ip CNAME .
 32.zz.200.2806.rpz-ip CNAME .
 31.zz.202.2806.rpz-ip CNAME .
