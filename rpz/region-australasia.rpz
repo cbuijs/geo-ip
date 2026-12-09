@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796731670 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796818075 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -6305,6 +6305,8 @@ vu CNAME .
 23.0.118.229.141.rpz-ip CNAME .
 23.0.124.229.141.rpz-ip CNAME .
 22.0.140.229.141.rpz-ip CNAME .
+23.0.166.229.141.rpz-ip CNAME .
+22.0.168.229.141.rpz-ip CNAME .
 16.0.0.243.141.rpz-ip CNAME .
 19.0.0.92.143.rpz-ip CNAME .
 16.0.0.96.143.rpz-ip CNAME .
@@ -7744,7 +7746,7 @@ vu CNAME .
 23.0.252.146.192.rpz-ip CNAME .
 24.0.114.147.192.rpz-ip CNAME .
 24.0.151.147.192.rpz-ip CNAME .
-24.0.152.147.192.rpz-ip CNAME .
+23.0.152.147.192.rpz-ip CNAME .
 24.0.235.147.192.rpz-ip CNAME .
 24.0.246.147.192.rpz-ip CNAME .
 22.0.116.148.192.rpz-ip CNAME .
@@ -7758,11 +7760,14 @@ vu CNAME .
 23.0.228.148.192.rpz-ip CNAME .
 24.0.230.148.192.rpz-ip CNAME .
 24.0.36.149.192.rpz-ip CNAME .
+24.0.149.149.192.rpz-ip CNAME .
+24.0.239.149.192.rpz-ip CNAME .
 24.0.107.150.192.rpz-ip CNAME .
 24.0.129.150.192.rpz-ip CNAME .
 23.0.130.150.192.rpz-ip CNAME .
 22.0.132.150.192.rpz-ip CNAME .
 22.0.136.150.192.rpz-ip CNAME .
+24.0.144.150.192.rpz-ip CNAME .
 24.0.202.150.192.rpz-ip CNAME .
 23.0.218.150.192.rpz-ip CNAME .
 23.0.234.150.192.rpz-ip CNAME .
@@ -11311,7 +11316,10 @@ vu CNAME .
 48.zz.466.df0.2001.rpz-ip CNAME .
 48.zz.46a.df0.2001.rpz-ip CNAME .
 48.zz.46c.df0.2001.rpz-ip CNAME .
+48.zz.4a0.df0.2001.rpz-ip CNAME .
+48.zz.4e0.df0.2001.rpz-ip CNAME .
 40.zz.500.df0.2001.rpz-ip CNAME .
+48.zz.620.df0.2001.rpz-ip CNAME .
 48.zz.680.df0.2001.rpz-ip CNAME .
 48.zz.780.df0.2001.rpz-ip CNAME .
 48.zz.800.df0.2001.rpz-ip CNAME .
@@ -14076,8 +14084,12 @@ vu CNAME .
 48.zz.fa00.df7.2001.rpz-ip CNAME .
 48.zz.fac0.df7.2001.rpz-ip CNAME .
 48.zz.fb40.df7.2001.rpz-ip CNAME .
+48.zz.fdc0.df7.2001.rpz-ip CNAME .
 48.zz.fe00.df7.2001.rpz-ip CNAME .
+48.zz.fe40.df7.2001.rpz-ip CNAME .
 48.zz.ff00.df7.2001.rpz-ip CNAME .
+48.zz.ff40.df7.2001.rpz-ip CNAME .
+48.zz.ffc0.df7.2001.rpz-ip CNAME .
 32.zz.df9.2001.rpz-ip CNAME .
 32.zz.dfc.2001.rpz-ip CNAME .
 32.zz.e20.2001.rpz-ip CNAME .
