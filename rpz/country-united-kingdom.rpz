@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796990917 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797077316 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -90,7 +90,14 @@ gb CNAME .
 21.0.8.149.5.rpz-ip CNAME .
 17.0.0.150.5.rpz-ip CNAME .
 19.0.160.150.5.rpz-ip CNAME .
-16.0.0.151.5.rpz-ip CNAME .
+24.0.1.151.5.rpz-ip CNAME .
+23.0.2.151.5.rpz-ip CNAME .
+22.0.4.151.5.rpz-ip CNAME .
+21.0.8.151.5.rpz-ip CNAME .
+20.0.16.151.5.rpz-ip CNAME .
+19.0.32.151.5.rpz-ip CNAME .
+18.0.64.151.5.rpz-ip CNAME .
+17.0.128.151.5.rpz-ip CNAME .
 19.0.192.152.5.rpz-ip CNAME .
 19.0.64.153.5.rpz-ip CNAME .
 21.0.96.153.5.rpz-ip CNAME .
@@ -598,7 +605,8 @@ gb CNAME .
 22.0.8.146.45.rpz-ip CNAME .
 22.0.60.146.45.rpz-ip CNAME .
 22.0.68.146.45.rpz-ip CNAME .
-22.0.72.146.45.rpz-ip CNAME .
+24.0.72.146.45.rpz-ip CNAME .
+23.0.74.146.45.rpz-ip CNAME .
 22.0.116.146.45.rpz-ip CNAME .
 22.0.120.146.45.rpz-ip CNAME .
 22.0.144.146.45.rpz-ip CNAME .
@@ -2043,7 +2051,22 @@ gb CNAME .
 22.0.160.207.89.rpz-ip CNAME .
 21.0.168.207.89.rpz-ip CNAME .
 21.0.208.207.89.rpz-ip CNAME .
-16.0.0.213.89.rpz-ip CNAME .
+19.0.0.213.89.rpz-ip CNAME .
+21.0.32.213.89.rpz-ip CNAME .
+24.0.41.213.89.rpz-ip CNAME .
+23.0.42.213.89.rpz-ip CNAME .
+22.0.44.213.89.rpz-ip CNAME .
+20.0.48.213.89.rpz-ip CNAME .
+18.0.64.213.89.rpz-ip CNAME .
+23.0.128.213.89.rpz-ip CNAME .
+24.0.130.213.89.rpz-ip CNAME .
+22.0.132.213.89.rpz-ip CNAME .
+21.0.136.213.89.rpz-ip CNAME .
+24.0.146.213.89.rpz-ip CNAME .
+22.0.148.213.89.rpz-ip CNAME .
+21.0.152.213.89.rpz-ip CNAME .
+19.0.160.213.89.rpz-ip CNAME .
+18.0.192.213.89.rpz-ip CNAME .
 18.0.0.222.89.rpz-ip CNAME .
 19.0.96.222.89.rpz-ip CNAME .
 18.0.0.234.89.rpz-ip CNAME .
@@ -3209,7 +3232,6 @@ gb CNAME .
 20.0.96.148.136.rpz-ip CNAME .
 20.0.144.148.136.rpz-ip CNAME .
 21.0.160.148.136.rpz-ip CNAME .
-22.0.172.148.136.rpz-ip CNAME .
 21.0.176.148.136.rpz-ip CNAME .
 23.0.190.148.136.rpz-ip CNAME .
 19.0.224.148.136.rpz-ip CNAME .
@@ -3459,6 +3481,7 @@ gb CNAME .
 16.0.0.204.150.rpz-ip CNAME .
 16.0.0.206.150.rpz-ip CNAME .
 18.0.0.237.150.rpz-ip CNAME .
+24.0.113.237.150.rpz-ip CNAME .
 17.0.128.237.150.rpz-ip CNAME .
 22.0.120.251.150.rpz-ip CNAME .
 20.0.160.251.150.rpz-ip CNAME .
@@ -6415,6 +6438,7 @@ gb CNAME .
 19.0.64.203.193.rpz-ip CNAME .
 23.0.116.203.193.rpz-ip CNAME .
 23.0.192.203.193.rpz-ip CNAME .
+23.0.210.203.193.rpz-ip CNAME .
 21.0.240.203.193.rpz-ip CNAME .
 22.0.248.203.193.rpz-ip CNAME .
 24.0.255.203.193.rpz-ip CNAME .
@@ -8061,7 +8085,6 @@ gb CNAME .
 22.0.224.179.217.rpz-ip CNAME .
 21.0.232.179.217.rpz-ip CNAME .
 20.0.240.179.217.rpz-ip CNAME .
-22.0.4.180.217.rpz-ip CNAME .
 22.0.8.180.217.rpz-ip CNAME .
 24.0.15.180.217.rpz-ip CNAME .
 21.0.24.180.217.rpz-ip CNAME .
