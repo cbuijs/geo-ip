@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1798546076 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798632482 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -1669,7 +1669,6 @@ li CNAME .
 20.0.128.246.77.rpz-ip CNAME .
 21.0.80.247.77.rpz-ip CNAME .
 22.0.96.247.77.rpz-ip CNAME .
-24.0.193.247.77.rpz-ip CNAME .
 15.0.0.18.78.rpz-ip CNAME .
 24.0.207.24.78.rpz-ip CNAME .
 21.0.64.31.78.rpz-ip CNAME .
@@ -4361,6 +4360,7 @@ li CNAME .
 16.0.0.4.146.rpz-ip CNAME .
 24.0.6.19.146.rpz-ip CNAME .
 24.0.8.19.146.rpz-ip CNAME .
+24.0.34.19.146.rpz-ip CNAME .
 24.0.42.19.146.rpz-ip CNAME .
 24.0.52.19.146.rpz-ip CNAME .
 23.0.62.19.146.rpz-ip CNAME .
@@ -4568,6 +4568,7 @@ li CNAME .
 24.0.248.56.153.rpz-ip CNAME .
 19.0.32.60.153.rpz-ip CNAME .
 18.0.192.60.153.rpz-ip CNAME .
+19.0.96.70.153.rpz-ip CNAME .
 20.0.48.75.153.rpz-ip CNAME .
 19.0.128.75.153.rpz-ip CNAME .
 19.0.32.76.153.rpz-ip CNAME .
@@ -13622,7 +13623,6 @@ li CNAME .
 48.zz.2d58.67c.2001.rpz-ip CNAME .
 48.zz.2d5c.67c.2001.rpz-ip CNAME .
 48.zz.2d70.67c.2001.rpz-ip CNAME .
-48.zz.2d80.67c.2001.rpz-ip CNAME .
 48.zz.2d88.67c.2001.rpz-ip CNAME .
 48.zz.2d8c.67c.2001.rpz-ip CNAME .
 48.zz.2da8.67c.2001.rpz-ip CNAME .
@@ -15337,7 +15337,6 @@ li CNAME .
 29.zz.56c0.2a06.rpz-ip CNAME .
 29.zz.57c0.2a06.rpz-ip CNAME .
 29.zz.5880.2a06.rpz-ip CNAME .
-29.zz.5c40.2a06.rpz-ip CNAME .
 29.zz.5d00.2a06.rpz-ip CNAME .
 29.zz.5f00.2a06.rpz-ip CNAME .
 32.zz.5f80.2a06.rpz-ip CNAME .

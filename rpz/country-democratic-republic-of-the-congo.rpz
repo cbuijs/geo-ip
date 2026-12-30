@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA dummy-ns hostmaster 1798546069 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798632476 12h 15m 3w 3h
 @ NS dummy-ns
 dummy-ns A 0.0.0.0
 dummy-ns AAAA ::
@@ -27,6 +27,7 @@ cd CNAME .
 21.0.56.68.102.rpz-ip CNAME .
 22.0.152.68.102.rpz-ip CNAME .
 21.0.176.135.102.rpz-ip CNAME .
+22.0.64.200.102.rpz-ip CNAME .
 22.0.4.201.102.rpz-ip CNAME .
 22.0.248.202.102.rpz-ip CNAME .
 22.0.4.203.102.rpz-ip CNAME .
@@ -95,6 +96,7 @@ cd CNAME .
 28.zz.e00.2c0f.rpz-ip CNAME .
 32.zz.fc0.2c0f.rpz-ip CNAME .
 32.zz.19c0.2c0f.rpz-ip CNAME .
+32.zz.21a0.2c0f.rpz-ip CNAME .
 32.zz.4400.2c0f.rpz-ip CNAME .
 32.zz.5bc0.2c0f.rpz-ip CNAME .
 32.zz.60c0.2c0f.rpz-ip CNAME .
